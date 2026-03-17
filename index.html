@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horváth Levente Roland - Sakkozók</title>
+    <script type="module" src="js/index.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Híres sakkozók</h1>
+      </header>
+
+      <article>
+        <table border="1">
+          <thead>
+            <tr>
+              <th id="rendez_nev">Név</th>
+              <th id="rendez_nemzet">Nemzetiség</th>
+              <th id="rendez_gyozelem">Győzelmek száma</th>
+            </tr>
+          </thead>
+          <tbody id="adatok"></tbody>
+        </table>
+      </article>
+
+      <section>
+        <h2>Sakktábla pozíciók</h2>
+        <div>
+          <label for="pozicio1">1. pozíció:</label>
+          <input
+            type="text"
+            id="pozicio1"
+            name="pozicio1"
+            placeholder="pl. e4"
+          />
+        </div>
+
+        <div>
+          <label for="pozicio2">2. pozíció:</label>
+          <input
+            type="text"
+            id="pozicio2"
+            name="pozicio2"
+            placeholder="pl. d5"
+          />
+        </div>
+      </section>
+
+      <footer>
+        <p>&copy; Horváth Levente Roland</p>
+      </footer>
+    </main>
+  </body>
+</html>
